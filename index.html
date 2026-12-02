@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <title>Weather-App</title>
+</head>
+<body>
+    <div class="container">
+        <div class="search">
+            <i class="fa-solid fa-location-dot map"></i>
+            <input type="text" id="" placeholder="Enter City Name">
+            <button><i class="fa-solid fa-magnifying-glass"></i></button>
+        </div>
+        <div class="weather">
+            <img src="assets/clouds.png">
+            <p class="temperature">0<span>°C</span></p>
+            <p class="description">Clouds</p>
+        </div>
+        <div class="details">
+            <div class="humidity">
+                <i class="fa-solid fa-water"></i>
+                <div class="info">
+                    <p>50%</p>
+                    <p>Humidity</p>
+                </div>
+            </div>
+            <div class="wind">
+                <i class="fa-solid fa-wind"></i>
+                <div class="info">
+                    <p>5 Km/h</p>
+                    <p>Wind Speed</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="not-found">
+            <div class="box">
+                <img src="assets/404.png" alt="">
+                <p>Ooooppss!!! Location not found</p>
+            </div>
+        </div>
+    </div>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
